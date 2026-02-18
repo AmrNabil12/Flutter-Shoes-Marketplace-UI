@@ -1,0 +1,93 @@
+# ============================================================================
+# Shoes Online Marketplace — .gitignore
+# Flutter / Dart project
+# ============================================================================
+
+# ── Miscellaneous ─────────────────────────────────────────────────────────────
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ── IDE / Editor ──────────────────────────────────────────────────────────────
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code — launch/task configs are personal; uncomment to exclude
+# .vscode/
+
+# ── Flutter / Dart / Pub ──────────────────────────────────────────────────────
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Code-generated files (build_runner, freezed, mockito, etc.)
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ── Symbolication ─────────────────────────────────────────────────────────────
+app.*.symbols
+
+# ── Obfuscation ───────────────────────────────────────────────────────────────
+app.*.map.json
+
+# ── Android ───────────────────────────────────────────────────────────────────
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+android/local.properties
+
+# Signing — NEVER commit signing keys or keystore credentials
+android/key.properties
+*.keystore
+*.jks
+
+# ── iOS / macOS ───────────────────────────────────────────────────────────────
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+macos/Pods/
+
+# ── Windows (Flutter ephemeral generated files) ───────────────────────────────
+windows/flutter/ephemeral/
+
+# ── Linux (Flutter ephemeral generated files) ─────────────────────────────────
+linux/flutter/ephemeral/
+
+# ── macOS (Flutter ephemeral generated files) ────────────────────────────────
+macos/Flutter/ephemeral/
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+# NEVER commit credentials, API keys, or environment files
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Firebase (contain project credentials)
+google-services.json
+GoogleService-Info.plist
+
+# ── Test / Coverage ───────────────────────────────────────────────────────────
+coverage/
+lcov.info
